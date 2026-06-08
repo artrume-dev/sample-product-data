@@ -1,0 +1,441 @@
+{
+  "totalProductCount": 12,
+  "loadedProductCount": 6,
+  "loadMoreLabel": "Load More",
+  "filterProducts": [
+    {
+      "productTcmId": "tcm:14-1986191",
+      "newLabel": "New",
+      "productUrl": "https://tst-uk.cgn.canon-europa.com/cameras/eos-r5/",
+      "imageUrl": "//i1.adis.ws/i/canon/apple-500x500_ce4911bace6e42358d79d537b23e25a8",
+      "productLabel": "Mirrorless Cameras",
+      "productName": "Canon EOS R5",
+      "productEnglishName": "Canon EOS R5",
+      "productKeywordId": "tcm:14-1986186-1024",
+      "productDesc": "Re-think what you know about mirrorless cameras. The EOS R5 uncompromising performance will revolutionise your photography and filmmaking.",
+      "mercuryCode": "3380C040",
+      "productPromotions": [
+        {
+          "promoLabel": "Cashback £30 Off",
+          "promoColor": "blue",
+          "promoLinkTarget": "_blank",
+          "promoUrl": "/where_to_buy/for_work/"
+        },
+        {
+          "promoLabel": "Black Friday Offer £20",
+          "promoColor": "black",
+          "promoLinkTarget": "_blank",
+          "promoUrl": "https://store.canon.co.uk/canon-eos-r5/4147C025/"
+        }
+      ],
+      "ctaButtons": [
+        {
+          "label": "Shop Now",
+          "url": "https://store.canon.co.uk/canon-eos-r5/4147C025/",
+          "englishTitle": "Shop Now"
+        }
+      ],
+      "ctaLinks": [
+        {
+          "label": "View details",
+          "url": "https://tst-uk.cgn.canon-europa.com/cameras/eos-r5/",
+          "englishTitle": "View details"
+        }
+      ],
+      "findaRetailer": {
+        "psConfig": "5e3c8ead7d4211001976a49e",
+        "psScript": "//cdn.pricespider.com/1/lib/ps-widget.js",
+        "retailerAvailable": true
+      },
+      "compareToggle": {
+        "specId": "tcm:14-1988818",
+        "toggleLabel": "COMPARE",
+        "tealiumGroupNames": "Cameras,Video Cameras",
+        "productGroupNames": "Cameras,Video Cameras",
+        "productGroupIds": "tcm:14-2038899-1024,tcm:14-2038897-1024"
+      },
+      "filterProductTags": {
+        "filterKeywordInfo": [
+          {
+            "id": "tcm:14-2073437-1024",
+            "parentKey": "tcm:14-2073258-1024"
+          },
+          {
+            "id": "tcm:14-2073335-1024",
+            "parentKey": "tcm:14-2073247-1024"
+          },
+          {
+            "id": "tcm:14-2073480-1024",
+            "parentKey": "tcm:14-2073401-1024"
+          },
+          {
+            "id": "tcm:14-2073319-1024",
+            "parentKey": "tcm:14-2073268-1024"
+          },
+          {
+            "id": "tcm:14-2073332-1024",
+            "parentKey": "tcm:14-2073331-1024"
+          },
+          {
+            "id": "tcm:14-2073487-1024",
+            "parentKey": "tcm:14-2073229-1024"
+          }
+        ]
+      }
+    },
+    {
+      "productTcmId": "tcm:14-1987624",
+      "newLabel": null,
+      "productUrl": "https://tst-uk.cgn.canon-europa.com/flexpage/develop/product/eos-rp/",
+      "imageUrl": "//i1.adis.ws/i/canon/eagle_dcbc6c4b5abe44f0ad00e1bdbfcea134",
+      "productLabel": "Mirrorless Cameras",
+      "productName": "Canon EOS RP",
+      "productEnglishName": "Canon EOS RP",
+      "productKeywordId": "tcm:14-1960134-1024",
+      "productDesc": "A small, lightweight and intuitive full-frame mirrorless camera designed for travel and everyday photography.",
+      "mercuryCode": "3380C040",
+      "productPromotions": [],
+      "ctaButtons": [
+        {
+          "label": "Shop Now",
+          "url": "https://store.canon.co.uk/canon-eos-rp/3380C040/",
+          "englishTitle": "Shop Now"
+        }
+      ],
+      "ctaLinks": [
+        {
+          "label": "View details",
+          "url": "https://tst-uk.cgn.canon-europa.com/flexpage/develop/product/eos-rp/",
+          "englishTitle": "View details"
+        }
+      ],
+      "findaRetailer": {
+        "psConfig": "5e3c8ead7d4211001976a49e",
+        "psScript": "//cdn.pricespider.com/1/lib/ps-widget.js",
+        "retailerAvailable": true
+      },
+      "compareToggle": {
+        "specId": "tcm:14-2073510",
+        "toggleLabel": "COMPARE",
+        "tealiumGroupNames": "Cameras,Video Cameras",
+        "productGroupNames": "Cameras,Video Cameras",
+        "productGroupIds": "tcm:14-2038899-1024,tcm:14-2038897-1024"
+      },
+      "filterProductTags": {
+        "filterKeywordInfo": [
+          {
+            "id": "tcm:14-2073303-1024",
+            "parentKey": "tcm:14-2073258-1024"
+          },
+          {
+            "id": "tcm:14-2073415-1024",
+            "parentKey": "tcm:14-2073247-1024"
+          },
+          {
+            "id": "tcm:14-2073402-1024",
+            "parentKey": "tcm:14-2073401-1024"
+          },
+          {
+            "id": "tcm:14-2073304-1024",
+            "parentKey": "tcm:14-2073268-1024"
+          },
+          {
+            "id": "tcm:14-2073396-1024",
+            "parentKey": "tcm:14-2073331-1024"
+          },
+          {
+            "id": "tcm:14-2073487-1024",
+            "parentKey": "tcm:14-2073229-1024"
+          }
+        ]
+      }
+    },
+    {
+      "productTcmId": "tcm:14-2014698",
+      "newLabel": null,
+      "productUrl": "https://tst-uk.cgn.canon-europa.com/flexpage/develop/product/eos-m50/",
+      "imageUrl": "//i1.adis.ws/i/canon/eagle_dcbc6c4b5abe44f0ad00e1bdbfcea134",
+      "productLabel": "Mirrorless Cameras",
+      "productName": "Canon EOS M50",
+      "productEnglishName": "Canon EOS M50",
+      "productKeywordId": "tcm:14-2012204-1024",
+      "productDesc": "Step into the future with the innovative technology in this cool, compact and connected mirrorless camera.",
+      "mercuryCode": "2680C058",
+      "productPromotions": [],
+      "ctaButtons": [
+        {
+          "label": "Shop Now",
+          "url": "https://store.canon.co.uk/canon-eos-m50/2680C058/",
+          "englishTitle": "Shop Now"
+        }
+      ],
+      "ctaLinks": [
+        {
+          "label": "View details",
+          "url": "https://tst-uk.cgn.canon-europa.com/flexpage/develop/product/eos-m50/",
+          "englishTitle": "View details"
+        }
+      ],
+      "findaRetailer": {
+        "psConfig": "5e3c8ead7d4211001976a49e",
+        "psScript": "//cdn.pricespider.com/1/lib/ps-widget.js",
+        "retailerAvailable": true
+      },
+      "compareToggle": null,
+      "filterProductTags": {
+        "filterKeywordInfo": [
+          {
+            "id": "tcm:14-2073441-1024",
+            "parentKey": "tcm:14-2073268-1024"
+          },
+          {
+            "id": "tcm:14-2073456-1024",
+            "parentKey": "tcm:14-2073281-1024"
+          },
+          {
+            "id": "tcm:14-2073244-1024",
+            "parentKey": "tcm:14-2073243-1024"
+          },
+          {
+            "id": "tcm:14-2073275-1024",
+            "parentKey": "tcm:14-2073247-1024"
+          },
+          {
+            "id": "tcm:14-2073376-1024",
+            "parentKey": "tcm:14-2073331-1024"
+          },
+          {
+            "id": "tcm:14-2073487-1024",
+            "parentKey": "tcm:14-2073229-1024"
+          }
+        ]
+      }
+    },
+    {
+      "productTcmId": "tcm:14-2014319",
+      "newLabel": null,
+      "productUrl": "https://tst-uk.cgn.canon-europa.com/flexpage/develop/product/eos-m200/",
+      "imageUrl": "//i1.adis.ws/i/canon/eagle_dcbc6c4b5abe44f0ad00e1bdbfcea134",
+      "productLabel": "Mirrorless Cameras",
+      "productName": "Canon EOS M200",
+      "productEnglishName": "Canon EOS M200",
+      "productKeywordId": "tcm:14-2012201-1024",
+      "productDesc": "A blend of DSLR quality and smartphone convenience in a smart, go-anywhere body. Great photography has never been easier or more fun.",
+      "mercuryCode": "3699C028",
+      "productPromotions": [],
+      "ctaButtons": [
+        {
+          "label": "Shop Now",
+          "url": "https://store.canon.co.uk/canon-eos-m200/3699C028/",
+          "englishTitle": "Shop Now"
+        }
+      ],
+      "ctaLinks": [
+        {
+          "label": "View details",
+          "url": "https://tst-uk.cgn.canon-europa.com/flexpage/develop/product/eos-m200/",
+          "englishTitle": "View details"
+        }
+      ],
+      "findaRetailer": {
+        "psConfig": "5e3c8ead7d4211001976a49e",
+        "psScript": "//cdn.pricespider.com/1/lib/ps-widget.js",
+        "retailerAvailable": true
+      },
+      "compareToggle": null,
+      "filterProductTags": {
+        "filterKeywordInfo": [
+          {
+            "id": "tcm:14-2073308-1024",
+            "parentKey": "tcm:14-2073256-1024"
+          },
+          {
+            "id": "tcm:14-2073475-1024",
+            "parentKey": "tcm:14-2073247-1024"
+          },
+          {
+            "id": "tcm:14-2073428-1024",
+            "parentKey": "tcm:14-2073401-1024"
+          },
+          {
+            "id": "tcm:14-2073449-1024",
+            "parentKey": "tcm:14-2073268-1024"
+          },
+          {
+            "id": "tcm:14-2073487-1024",
+            "parentKey": "tcm:14-2073229-1024"
+          }
+        ]
+      }
+    },
+    {
+      "productTcmId": "tcm:14-2014637",
+      "newLabel": null,
+      "productUrl": "https://tst-uk.cgn.canon-europa.com/flexpage/develop/product/eos-600d/",
+      "imageUrl": "//i1.adis.ws/i/canon/eagle_dcbc6c4b5abe44f0ad00e1bdbfcea134",
+      "productLabel": "DSLR Cameras",
+      "productName": "Canon EOS 600D",
+      "productEnglishName": "Canon EOS 600D",
+      "productKeywordId": "tcm:14-2012165-1024",
+      "productDesc": "",
+      "mercuryCode": "",
+      "productPromotions": [],
+      "ctaButtons": [
+        {
+          "label": "Where To Buy",
+          "url": "/where-to-buy",
+          "englishTitle": "Where To Buy"
+        }
+      ],
+      "ctaLinks": [
+        {
+          "label": "View details",
+          "url": "https://tst-uk.cgn.canon-europa.com/flexpage/develop/product/eos-600d/",
+          "englishTitle": "View details"
+        }
+      ],
+      "findaRetailer": null,
+      "compareToggle": null,
+      "filterProductTags": {
+        "filterKeywordInfo": [
+          {
+            "id": "tcm:14-2073415-1024",
+            "parentKey": "tcm:14-2073247-1024"
+          },
+          {
+            "id": "tcm:14-2073407-1024",
+            "parentKey": "tcm:14-2073247-1024"
+          },
+          {
+            "id": "tcm:14-2073450-1024",
+            "parentKey": "tcm:14-2073322-1024"
+          },
+          {
+            "id": "tcm:14-2073455-1024",
+            "parentKey": "tcm:14-2073401-1024"
+          },
+          {
+            "id": "tcm:14-2073257-1024",
+            "parentKey": "tcm:14-2073256-1024"
+          },
+          {
+            "id": "tcm:14-2073337-1024",
+            "parentKey": "tcm:14-2073229-1024"
+          },
+          {
+            "id": "tcm:14-2073487-1024",
+            "parentKey": "tcm:14-2073229-1024"
+          }
+        ]
+      }
+    },
+    {
+      "productTcmId": "tcm:14-2014626",
+      "newLabel": null,
+      "productUrl": "https://tst-uk.cgn.canon-europa.com/flexpage/develop/product/eos-5ds/",
+      "imageUrl": "//i1.adis.ws/i/canon/eagle_dcbc6c4b5abe44f0ad00e1bdbfcea134",
+      "productLabel": "DSLR Cameras",
+      "productName": "Canon EOS 5DS",
+      "productEnglishName": "Canon EOS 5DS",
+      "productKeywordId": "tcm:14-2012163-1024",
+      "productDesc": "50.6 Megapixels and Dual DIGIC 6 processors combine to create a new benchmark in high-resolution imaging.",
+      "mercuryCode": "0581C008",
+      "productPromotions": [],
+      "ctaButtons": [
+        {
+          "label": "Shop Now",
+          "url": "https://store.canon.co.uk/canon-eos-5ds/0581C008/",
+          "englishTitle": "Shop Now"
+        }
+      ],
+      "ctaLinks": [
+        {
+          "label": "View details",
+          "url": "https://tst-uk.cgn.canon-europa.com/flexpage/develop/product/eos-5ds/",
+          "englishTitle": "View details"
+        }
+      ],
+      "findaRetailer": {
+        "psConfig": "5e3c8ead7d4211001976a49e",
+        "psScript": "//cdn.pricespider.com/1/lib/ps-widget.js",
+        "retailerAvailable": true
+      },
+      "compareToggle": null,
+      "filterProductTags": {
+        "filterKeywordInfo": [
+          {
+            "id": "tcm:14-2073380-1024",
+            "parentKey": "tcm:14-2073247-1024"
+          },
+          {
+            "id": "tcm:14-2073371-1024",
+            "parentKey": "tcm:14-2073243-1024"
+          },
+          {
+            "id": "tcm:14-2073259-1024",
+            "parentKey": "tcm:14-2073258-1024"
+          },
+          {
+            "id": "tcm:14-2073323-1024",
+            "parentKey": "tcm:14-2073322-1024"
+          },
+          {
+            "id": "tcm:14-2073455-1024",
+            "parentKey": "tcm:14-2073401-1024"
+          },
+          {
+            "id": "tcm:14-2073230-1024",
+            "parentKey": "tcm:14-2073229-1024"
+          },
+          {
+            "id": "tcm:14-2073487-1024",
+            "parentKey": "tcm:14-2073229-1024"
+          }
+        ]
+      }
+    }
+  ],
+  "availableFacets": [
+    "2073437",
+    "2073415",
+    "2073337",
+    "2073259",
+    "2073335",
+    "2073456",
+    "2073455",
+    "2073257",
+    "2073332",
+    "2073376",
+    "2073475",
+    "2073396",
+    "2073275",
+    "2073450",
+    "2073230",
+    "2073371",
+    "2073308",
+    "2073407",
+    "2073428",
+    "2073449",
+    "2073304",
+    "2073303",
+    "2073402",
+    "2073323",
+    "2073487",
+    "2073244",
+    "2073441",
+    "2073480",
+    "2073380",
+    "2073319",
+    "filterA1",
+    "filterB2",
+    "filterB3",
+    "filterB5",
+    "filterB7",
+    "filterC1",
+    "filterC2",
+    "filterC3",
+    "filterD1",
+    "filterE3",
+    "filterE4"
+  ]
+}
